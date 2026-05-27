@@ -1,4 +1,4 @@
-# 🎮 GameAffect: Topology-Driven EEG-Based Cognitive State Recognition
+# 🎮 GameAffect: EEG Sensor-Based Cognitive States Recognition During Video Gameplay Interaction
 ## 📌 Overview
 * This repository presents a topology-driven framework for recognizing cognitive states—engagement, interest, stress, and excitement—from EEG signals recorded during video gameplay.
 * The approach leverages Topological Data Analysis (TDA) to capture intrinsic geometric structures in neural signals, enabling robust and interpretable feature extraction beyond conventional methods.
